@@ -1,0 +1,16 @@
+/* Images at rest; title and metadata reveal together on hover/focus. */
+.works-grid .work-visual{border-radius:5px;overflow:hidden;isolation:isolate}
+.works-grid .work .work-visual::after,.works-grid .work .work-visual:has(.image-missing)::after{content:'';display:block;position:absolute;inset:0;z-index:1;background:rgba(0,0,0,.5);opacity:0;pointer-events:none;border-radius:inherit;transition:opacity .3s var(--ease)}
+.works-grid .work .work-visual>img,.works-grid .work a:hover .work-visual>img,.works-grid .work:focus-within .work-visual>img{filter:none!important;transform:none!important}
+.works-grid .work .work-title,.works-grid .work .work-visual:has(.image-missing) .work-title{display:flex;position:absolute;left:20px;right:20px;bottom:21px;z-index:2;align-items:flex-end;justify-content:space-between;gap:16px;margin:0;color:#fff;text-shadow:none;opacity:0;visibility:hidden;transform:translateY(7px);pointer-events:none;transition:opacity .3s var(--ease),transform .3s var(--ease),visibility .3s}
+.works-grid .work .work-title h3{font:500 clamp(18px,1.7vw,30px)/1.18 var(--sans);letter-spacing:-.04em;text-align:left;max-width:64%;margin:0;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px;overflow-wrap:anywhere}
+.works-grid .work .work-hover-meta{display:flex;flex-direction:column;align-items:flex-end;text-align:right;max-width:36%;min-width:0;gap:3px;padding-bottom:1px}
+.works-grid .work .work-hover-meta span,.works-grid .work a:hover .work-title .work-hover-meta span{display:block;font:400 clamp(9px,.85vw,12px)/1.5 var(--sans);letter-spacing:0;color:inherit;transform:none!important;transition:none;overflow-wrap:anywhere}
+.works-grid .work:hover .work-visual::after,.works-grid .work:focus-within .work-visual::after{opacity:1}
+.works-grid .work:hover .work-visual .work-title,.works-grid .work:focus-within .work-visual .work-title{opacity:1;visibility:visible;transform:translateY(0)}
+/* Missing files remain honest placeholders; they follow the same reveal behavior. */
+.works-grid .image-missing b{opacity:0}.works-grid .image-missing small{transition:opacity .25s}.works-grid .work:hover .image-missing small,.works-grid .work:focus-within .image-missing small{opacity:0}
+@media(max-width:1000px){.works-grid .work .work-title{left:16px;right:16px;bottom:18px;gap:12px}.works-grid .work .work-title h3{font-size:clamp(18px,2.2vw,25px)}}
+@media(max-width:650px){.works-grid .work .work-title{left:11px;right:11px;bottom:14px;gap:8px;flex-wrap:wrap}.works-grid .work .work-title h3{font-size:16px;max-width:100%;text-underline-offset:4px;text-decoration-thickness:1px}.works-grid .work .work-hover-meta{max-width:100%;width:100%;gap:1px}.works-grid .work .work-hover-meta span{font-size:8px}.works-grid .work .work-title{row-gap:8px}}
+@media(hover:none),(pointer:coarse){.works-grid .work .work-title,.works-grid .work .work-visual:has(.image-missing) .work-title{opacity:1;visibility:visible;transform:none}.works-grid .work .work-visual::after,.works-grid .work .work-visual:has(.image-missing)::after{opacity:1;background:linear-gradient(to top,rgba(0,0,0,.68),transparent 65%)}.works-grid .image-missing small{display:none}}
+@media(prefers-reduced-motion:reduce){.works-grid .work .work-title,.works-grid .work .work-visual::after,.works-grid .image-missing small{transition:none!important}}

@@ -1,0 +1,19 @@
+/* Thumbnail images keep their native proportions, without decorative frames. */
+.fashion-thumbnails .fashion-thumb,
+body[data-page=fashion] #works .fashion-thumb{flex:0 0 auto!important;width:auto!important;min-width:0!important;height:40px!important;min-height:40px!important;max-height:40px!important;padding:0!important;border:0!important;border-radius:0;background:none;box-shadow:none;opacity:.6;}
+.fashion-thumbnails .fashion-thumb[aria-pressed=true],.fashion-thumbnails .fashion-thumb:hover{opacity:1;}
+.fashion-thumbnails .fashion-thumb>span{inset:0;background:transparent;}
+.fashion-thumbnails .fashion-thumb img{display:block;width:100%;height:100%;max-height:none;aspect-ratio:auto;object-fit:contain;background:transparent;}
+.fashion-thumbnails .fashion-thumb:focus-visible,.artwork-thumbnail-controls .artwork-thumbnail:focus-visible{outline:2px solid var(--red);outline-offset:3px;}
+.artwork-thumbnail-controls .artwork-thumbnail{flex:0 0 auto;width:auto;height:70px;padding:0;border:0!important;background:none;box-shadow:none;}
+.artwork-thumbnail-controls .artwork-thumbnail img{width:100%;height:100%;object-fit:contain;}
+body[data-page=design] .design-collections .collection-grid.masonry-ready>.work{grid-row-end:span var(--rows,1)!important;align-self:start;}
+@media(max-width:760px){.fashion-thumbnails .fashion-thumb,body[data-page=fashion] #works .fashion-thumb{height:32px!important;min-height:32px!important;max-height:32px!important;}.artwork-thumbnail-controls .artwork-thumbnail{height:48px;}}
+
+/* The site story belongs alongside the personal introduction. */
+.about-website{width:min(100%,1240px);max-width:none;margin:0 auto 85px;padding-top:32px;border-top:1px solid #92000030;}
+.about-website h2{margin:0 0 22px;color:var(--red);font:400 clamp(30px,3.4vw,48px)/1.1 var(--serif);letter-spacing:-.035em;}
+.about-website p{margin:0;font:400 clamp(14px,1.12vw,16px)/1.9 var(--sans);}
+.about-website a{color:var(--red);text-decoration:underline;text-underline-offset:3px;}
+.about-website a:hover{text-decoration-thickness:2px;}
+@media(max-width:650px){.about-website{margin-bottom:55px;padding-top:26px;}}
