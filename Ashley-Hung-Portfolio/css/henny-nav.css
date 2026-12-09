@@ -1,0 +1,6 @@
+/* Henny Penny on all five star labels, at every breakpoint. */
+@font-face{font-family:'Henny Penny';src:local('Henny Penny'),local('HennyPenny-Regular'),url('https://fonts.gstatic.com/s/hennypenny/v17/wXKvE3UZookzsxz_kjGSfMQvt3M7tMDT.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap;}
+.star-navigation>a,.star-navigation>a>span{font-family:'Henny Penny',cursive!important;font-weight:400!important;font-style:normal!important;font-synthesis:none;}
+
+/* Second embedded web-font family: the existing sans-serif design uses Lexend. */
+@font-face{font-family:'Lexend';src:local('Lexend Regular'),local('Lexend-Regular'),url('https://fonts.gstatic.com/s/lexend/v26/wlpwgwvFAVdoq2_v-6QU.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap;}
