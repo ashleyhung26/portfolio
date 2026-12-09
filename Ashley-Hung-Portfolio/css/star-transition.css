@@ -1,5 +1,0 @@
-html.star-transition-incoming:before{content:'';position:fixed;inset:0;z-index:100000;background:#f2eadc;pointer-events:auto;}
-.vortex-curtain{position:fixed;inset:0;z-index:100001;overflow:hidden;background:#f2eadc;pointer-events:auto;will-change:opacity;contain:strict;}
-.vortex-spinner{position:absolute;left:50%;top:50%;width:clamp(86px,9vw,132px);height:clamp(86px,9vw,132px);transform:translate(-50%,-50%);will-change:transform;pointer-events:none;}
-.vortex-spinner svg{display:block;width:100%;height:100%;}
-@media(prefers-reduced-motion:reduce){html.star-transition-incoming:before,.vortex-curtain{display:none!important}}

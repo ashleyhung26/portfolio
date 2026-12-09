@@ -1,8 +1,0 @@
-/* Stars land above the catalog; the transparent canvas never catches clicks. */
-body[data-page="home"] #site-content{position:relative;}
-.homepage-star-rain{position:absolute;top:0;left:0;display:block;pointer-events:none;z-index:3;}
-.star-rain-handles{position:absolute;inset:0;pointer-events:none;z-index:4;}
-.star-rain-handle{position:absolute;width:24px;height:24px;padding:0;border:0;border-radius:50%;background:transparent;transform:translate(-50%,-50%);pointer-events:auto;cursor:grab!important;touch-action:none;user-select:none;-webkit-user-select:none;}
-.star-rain-handle.is-dragging{cursor:grabbing!important;z-index:1;}
-.star-rain-handle:focus-visible{outline:1px dashed var(--red);outline-offset:2px;}
-@media(prefers-reduced-motion:reduce){.homepage-star-rain{display:none;}}

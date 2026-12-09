@@ -1,2 +1,0 @@
-/* Reserve the incoming red curtain before the destination page paints. */
-(()=>{try{const raw=sessionStorage.getItem('ashley-star-transition');if(!raw)return;const pending=JSON.parse(raw);const navigation=performance.getEntriesByType('navigation')[0]?.type;if(Date.now()-pending.at<6000&&navigation!=='back_forward'&&!matchMedia('(prefers-reduced-motion:reduce)').matches){window.__ashleyStarIncoming=pending;document.documentElement.classList.add('star-transition-incoming');}else sessionStorage.removeItem('ashley-star-transition');}catch{}})();

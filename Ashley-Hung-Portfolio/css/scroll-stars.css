@@ -1,7 +1,0 @@
-/* The count belongs to its heading, not the navigation divider. */
-.catalog-layout .catalog-count{display:block;position:static;margin:16px 0 0;padding:0;color:var(--muted);font:400 9px/1.5 var(--sans);letter-spacing:.12em;text-transform:uppercase}
-/* JS maps actual scroll distance to this angle. There is no timed rotation,
-   inertia or transform transition: the silhouette stops when scrolling stops. */
-body[data-page=home] .star-navigation .nav-star path{transform-box:fill-box;transform-origin:center;transform:rotate(var(--scroll-star-angle,0deg));animation:none!important;transition:fill .3s,stroke .3s}
-@media(max-width:760px){.catalog-layout .catalog-count{margin-top:12px;font-size:9px}.catalog-layout>.page-intro{margin-bottom:28px}}
-@media(prefers-reduced-motion:reduce){body[data-page=home] .star-navigation .nav-star path{transform:none!important}}
